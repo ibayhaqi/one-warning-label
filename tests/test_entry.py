@@ -4,7 +4,7 @@ import sys
 import tempfile
 import unittest
 
-EXPECTED = "WARNING: Bonds skin instantly; most objects, eventually."
+EXPECTED = "WARNING: Bonds fingers instantly; everything else, eventually."
 
 
 def run_entry(tmpdir):
@@ -32,7 +32,7 @@ class TestEntry(unittest.TestCase):
         self.assertEqual(label, EXPECTED)
 
     def test_character_count(self):
-        self.assertEqual(len(EXPECTED), 56)
+        self.assertEqual(len(EXPECTED), 62)
 
 
 if __name__ == "__main__":

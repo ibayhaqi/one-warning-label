@@ -9,7 +9,7 @@ warning label that should exist, written exactly as it would be printed.
 
 The label:
 
-> WARNING: Bonds skin instantly; most objects, eventually.
+> WARNING: Bonds fingers instantly; everything else, eventually.
 
 ## Run
 

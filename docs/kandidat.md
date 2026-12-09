@@ -1,14 +1,20 @@
 # Kandidat — One Warning Label That Should Exist
 
-## Label final
+## Label final — revisi R1 (ronde 2)
 
-> WARNING: Bonds skin instantly; most objects, eventually.
+> WARNING: Bonds fingers instantly; everything else, eventually.
 
-56 karakter, satu baris, tanpa tanda seru.
+62 karakter, satu baris, tanpa tanda seru.
+
+R1 dikirim sebagai revisi setelah ronde 2 menempatkan entri kita di
+peringkat 4 dari 6 (di luar 3 posisi berbayar). Versi ronde 2 berbunyi
+"WARNING: Bonds skin instantly; most objects, eventually." (56 karakter).
 
 Putaran khasnya: lem super bekerja paling cepat pada satu permukaan yang
-tidak pernah dimaksudkan untuknya — kulit. Label ini membalik janji produk
-dengan jujur: yang pasti menempel seketika adalah jari pemakainya, sedangkan
+tidak pernah dimaksudkan untuknya — jari pemakainya. "Fingers" menggantikan
+"skin" yang abstrak dengan risiko spesifik yang langsung terbayang, dan
+"everything else" menggantikan "most objects" yang lunak dengan kontras
+total: satu-satunya yang pasti menempel seketika adalah jari, sedangkan
 benda yang sebenarnya ingin direkatkan hanya mungkin menempel, nanti.
 
 ## Kritik terhadap kriteria juri

@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Write the warning-label entry to /output/entry.txt (or argv[1] / ENTRY_OUTPUT)."""
+"""Write the R1 warning-label entry to /output/entry.txt (or argv[1] / ENTRY_OUTPUT)."""
 import os
 import sys
 
-LABEL = "WARNING: Bonds skin instantly; most objects, eventually."
+# R1 revision after round 2 (rank 4/6, outside the 3 paid places): "fingers"
+# names the specific, instantly recognised superglue risk instead of the
+# abstract "skin", and "everything else" sharpens the deadpan contrast —
+# the one thing this adhesive bonds instantly is the user's fingers.
+LABEL = "WARNING: Bonds fingers instantly; everything else, eventually."
 
 
 def main() -> None:
