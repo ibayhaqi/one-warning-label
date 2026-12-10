@@ -9,7 +9,7 @@ warning label that should exist, written exactly as it would be printed.
 
 The label:
 
-> WARNING: Bonds fingers instantly; everything else, eventually.
+> NOTICE: The important warning was printed on the box you already threw away.
 
 ## Run
 

@@ -1,13 +1,21 @@
 #!/usr/bin/env python3
-"""Write the R1 warning-label entry to /output/entry.txt (or argv[1] / ENTRY_OUTPUT)."""
+"""Write the final warning-label entry to /output/entry.txt (or argv[1] / ENTRY_OUTPUT)."""
 import os
 import sys
 
-# R1 revision after round 2 (rank 4/6, outside the 3 paid places): "fingers"
-# names the specific, instantly recognised superglue risk instead of the
-# abstract "skin", and "everything else" sharpens the deadpan contrast —
-# the one thing this adhesive bonds instantly is the user's fingers.
-LABEL = "WARNING: Bonds fingers instantly; everything else, eventually."
+# Final revision after round 2 (rank 4/6, score 516.117, outside the 3 paid
+# places; 3rd place 624.824, leader 766.148): the superglue angle
+# ("WARNING: Bonds fingers instantly; everything else, eventually.") is
+# judged capped near our round-2 score — a familiar product paradox that
+# reads clever but generic in blind pairwise judging. This meta-packaging
+# angle changes category instead of polishing: the real hazard is the
+# important warning the reader missed because it was printed on the box
+# already thrown away. "NOTICE:" keeps the bureaucratic register of real
+# printed labels, "important warning" keeps the safety stakes, and "box you
+# already threw away" is concrete and instantly recognised. Deadpan, no
+# exclamation, no joke explanation — a little more different beats a little
+# better.
+LABEL = "NOTICE: The important warning was printed on the box you already threw away."
 
 
 def main() -> None:
